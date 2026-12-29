@@ -170,3 +170,4 @@ Before deploying this project to a live server or pushing it to a public reposit
 - [ ] **Disable PHP error display in production**: Remove or turn off `ini_set('display_errors', 1)` in `register.php` (and avoid echoing raw `$conn->error` messages to users).
 - [ ] **Verify `uploads/` security**: Keep `uploads/index.html` (or disable directory listing) and consider restricting script execution inside `uploads/` via `.htaccess`.
 - [ ] **Harden cookies / CSRF**: Consider replacing the raw user ID `remember_user` cookie with a random server-side token and adding CSRF tokens to state-changing forms/actions.
+# smartevent
